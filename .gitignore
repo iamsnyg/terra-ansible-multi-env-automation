@@ -34,6 +34,7 @@ secrets.yml
 secret.tfvars
 *.tfvars
 *.tfvars.json
+aws/
 
 ######################################
 # SSH Keys (IMPORTANT for EC2)

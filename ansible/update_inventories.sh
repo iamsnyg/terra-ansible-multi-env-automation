@@ -2,7 +2,7 @@
 
 # Paths and Variables
 TERRAFORM_OUTPUT_DIR="../terraform"  # Replace with the actual Terraform directory path
-ANSIBLE_INVENTORY_DIR="./inventories"
+ANSIBLE_INVENTORY_DIR="../ansible/inventories"
 
 # Navigate to the Terraform directory
 cd "$TERRAFORM_OUTPUT_DIR" || { echo "Terraform directory not found"; exit 1; }
@@ -35,7 +35,7 @@ update_inventory_file() {
     echo "" >> "$inventory_file"
     echo "[servers:vars]" >> "$inventory_file"
     echo "ansible_user=ubuntu" >> "$inventory_file"
-    echo "ansible_ssh_private_key_file=/home/ubuntu/terraform/devops-key" >> "$inventory_file"
+    echo "ansible_ssh_private_key_file=/home/ubuntu/terra-ansible-multi-env-automation/terraform/devops-key" >> "$inventory_file"
     echo "ansible_python_interpreter=/usr/bin/python3" >> "$inventory_file"
 
     echo "Updated $env inventory: $inventory_file"

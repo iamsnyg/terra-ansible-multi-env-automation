@@ -1,0 +1,93 @@
+######################################
+# Terraform
+######################################
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+######################################
+# Ansible
+######################################
+*.retry
+hosts
+inventory.ini
+*.vault
+vault_pass.txt
+
+######################################
+# AWS / Credentials / Secrets
+######################################
+*.pem
+*.key
+*.pub
+credentials
+.aws/
+.env
+.env.*
+secrets.yml
+secret.tfvars
+*.tfvars
+*.tfvars.json
+
+######################################
+# SSH Keys (IMPORTANT for EC2)
+######################################
+id_rsa
+id_rsa.pub
+*.pem
+
+######################################
+# Logs & Temp Files
+######################################
+*.log
+*.tmp
+*.bak
+*.swp
+*.retry
+.DS_Store
+
+######################################
+# Python (Ansible uses Python)
+######################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+.venv/
+
+######################################
+# Node (if using frontend / tools)
+######################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+######################################
+# OS / Editor
+######################################
+.vscode/
+.idea/
+*.code-workspace
+
+######################################
+# Linux / Ubuntu Specific
+######################################
+*.deb
+*.cache
+*.pid
+
+######################################
+# Misc
+######################################
+*.zip
+*.tar
+*.gz

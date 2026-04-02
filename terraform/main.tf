@@ -9,24 +9,24 @@ module "dev-infra" {
 }
 
 # stg-infra
-module "stg-infra" {
-    source = "./infra"
-    env = "stg"
-    instance_count = 2
-    instance_type = "t2.small"
-    ami = "ami-05d2d839d4f73aafb"
-    volume_size = 10
-}
+# module "stg-infra" {
+#    source = "./infra"
+#    env = "stg"
+#    instance_count = 2
+#    instance_type = "t2.small"
+#    ami = "ami-05d2d839d4f73aafb"
+#    volume_size = 10
+#}
 
 # prd-infra
-module "prd-infra" {
-    source = "./infra"
-    env = "prd"
-    instance_count = 3
-    instance_type = "t2.micro"
-    ami = "ami-05d2d839d4f73aafb"
-    volume_size = 10
-}
+# module "prd-infra" {
+#    source = "./infra"
+#    env = "prd"
+#    instance_count = 3
+#    instance_type = "t2.micro"
+#    ami = "ami-05d2d839d4f73aafb"
+#    volume_size = 10
+# }
 
 output "dev_infra_ec2_public_ips" {
   value = module.dev-infra.ec2_public_ips
